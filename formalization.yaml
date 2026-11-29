@@ -8,10 +8,9 @@ project:
     length to the power 5/9 for all sufficiently large sides. The same bound
     holds for the optimal packing. Along half-integer sides the optimal waste
     divided by the square root of the side length tends to infinity.
-  # Intentionally incomplete until the investigator settles the human credit and rights.
-  authors: []
-  responsible_maintainers: []
-  license: null
+  authors: [Huilong Bian]
+  responsible_maintainers: [Huilong Bian]
+  license: Apache-2.0
 classification:
   arxiv: [math.MG, math.CA]
   msc2020: [52C15, 42B10]
@@ -19,6 +18,9 @@ sources:
   - title: A five-ninths lower bound for waste in packing a square with unit squares
     type: paper
     relationship: formalizes
+    contributors:
+      - name: Huilong Bian
+        role: Research initiator and director
     location: https://github.com/ArabesE/unit-square-packing-review/blob/480092bf18b1402d94a22acd4227b9b73b6828fb/publication/manuscript.pdf
     note: >-
       Original result of the same AI research project. The present project
@@ -44,6 +46,8 @@ status:
     Literal area lower bound over arbitrary indexing types, its optimal-waste
     consequence, and divergence along half-integers. Constants may depend on
     the separation parameter. The optimal unrestricted exponent remains open.
+    The zero hole counts refer to the Solution and its proof dependencies. The
+    three deliberate Challenge holes specify the statements for Comparator.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: [propext, Classical.choice, Quot.sound]
@@ -57,6 +61,8 @@ automation:
         including PID control and directed the research, independent auditing,
         complete formalization and publication preparation.
   notes: >-
+    Huilong Bian (GitHub ArabesE, ORCID 0009-0004-9227-8954) initiated and
+    directed the research and is responsible for maintaining this project.
     AI systems produced the mathematical discoveries, proofs, experiments,
     Lean formalization, manuscript and this compatibility port. Separate AI
     sessions conducted the earlier mathematical and formal verification audits.
@@ -69,13 +75,13 @@ fidelity:
     and count formula. Solution proves equality of the optimal-waste
     quantities at nonnegative side length.
 review:
-  status: Independently AI-audited reference formalization
+  status: agent-reviewed
+  reviewers: [Separate AI audit sessions]
   notes: >-
     The linked audit checked the reference development and the geometric
     interpretation. In a separate local comparison of this port, Comparator,
-    the Lean kernel, NanoDa and con-ron accepted all three targets. The full
-    hosted Palomar workflow has not run. Human academic peer review and definitive priority confirmation
-    remain outstanding.
+    the Lean kernel, NanoDa and con-ron accepted all three targets. Human
+    academic peer review and definitive priority confirmation remain outstanding.
 alignment:
   namespace: SquarePacking
   statements:
