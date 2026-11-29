@@ -1,5 +1,7 @@
 # Verification record
 
+Palomar registered these statements at version 1 using Lean 4.35.0 and source commit `b92c5a595de7f10a4e57f6e8cafd817c98ddf707`. Its registry verification and the earlier project preflight have distinct run records. [Registry entry](https://palomar-registry.org/entry?id=PALOMAR-2026-11-29-000043&version=1) · [Registry verification run](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/46227327634) · [Preflight](https://github.com/ArabesE/unit-square-packing-palomar/actions/runs/46225932916)
+
 The local Comparator accepted the complete Solution against all three named statements in the final Challenge. The Lean kernel and NanoDa each accepted the exported proof. The separate con-ron result was **accepted** with status `complete` and exit code 0. It reported 48,131 verified declarations. [Comparator transcript](evidence/comparator.log) · [con-ron outcome](evidence/con-ron.json)
 
 ## Exact inputs

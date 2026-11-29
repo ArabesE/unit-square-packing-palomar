@@ -21,12 +21,13 @@ sources:
     contributors:
       - name: Huilong Bian
         role: Research initiator and director
-    location: https://github.com/ArabesE/unit-square-packing-review/blob/480092bf18b1402d94a22acd4227b9b73b6828fb/publication/manuscript.pdf
+    id: "hexagon:2611.01326v1"
+    location: https://hexagonmath.org/2611.01326v1
     note: >-
       Original result of the same AI research project. The present project
       ports the existing public formalization of this already written argument.
-      The investigator reports that the paper was submitted to Hexagon and is
-      awaiting moderation.
+      Hexagon published version 1 on 29 November 2026 and lists the investigator
+      as contributor with no human author claimed for the paper.
   - title: On packing squares with equal squares
     type: article
     authors: [P. Erdős, R. L. Graham]
@@ -54,20 +55,25 @@ status:
 automation:
   methods:
     - method: autonomous
-      models: []
-      tool_setup: AI research, proof generation, Lean with Mathlib, and machine verification.
+      models: [Codex GPT-6.2 Astra]
+      tool_setup: Original mathematical research and Lean 4.24 proof, as disclosed in Hexagon v1.
       prompting_notes: >-
         The human investigator selected the problem, proposed control theory
         including PID control and directed the research, independent auditing,
-        complete formalization and publication preparation.
+        complete formalization and publication preparation with instructions
+        developed using ChatGPT-6.2.
+    - method: autonomous
+      models: []
+      tool_setup: Migration to Lean 4.35 with Mathlib, Comparator and kernel replay.
   notes: >-
     Huilong Bian (GitHub ArabesE, ORCID 0009-0004-9227-8954) initiated and
     directed the research and is responsible for maintaining this project.
     AI systems produced the mathematical discoveries, proofs, experiments,
-    Lean formalization, manuscript and this compatibility port. Separate AI
-    sessions conducted the earlier mathematical and formal verification audits.
-    The investigator reports understanding the central ideas and overall proof
-    structure without having independently verified every technical step.
+    original Lean formalization, manuscript and this compatibility port.
+    The Hexagon disclosure credits a separate Codex GPT-6.2 session with the
+    earlier mathematical and formal verification audits.
+    The investigator reports understanding some central ideas and the overall
+    proof structure and having checked only part of the contribution.
 fidelity:
   divergences: >-
     The Challenge uses center-angle images of the closed unit square and

@@ -1,15 +1,16 @@
-# Palomar submission fields
+# Palomar registration
 
-| Form field | Value |
+Palomar registered version 1 on 29 November 2026. Its source is the fixed commit below. The default branch also carries later publication metadata. [Registry entry](https://palomar-registry.org/entry?id=PALOMAR-2026-11-29-000043&version=1) · [Verified source](https://github.com/ArabesE/unit-square-packing-palomar/tree/b92c5a595de7f10a4e57f6e8cafd817c98ddf707)
+
+| Field | Registered source |
 | --- | --- |
 | GitHub repository | `ArabesE/unit-square-packing-palomar` |
-| Commit | The full 40-character SHA of the tested release. In that checkout, run `git rev-parse HEAD` and compare it with the preflight run's head SHA. |
-| Project path | Leave blank for the repository root. |
+| Commit | `b92c5a595de7f10a4e57f6e8cafd817c98ddf707` |
+| Project path | Repository root |
 | Comparator configuration | `comparator.json` (default) |
 | Formalization metadata | `formalization.yaml` (default) |
-| Authorization relationship for Huilong Bian | I am a responsible author or maintainer |
 
-Huilong Bian maintains the substantive formalization in this repository. If a delegate runs the predictive preflight with Bian's approval, the delegate's relationship is “I have approval from a responsible author or maintainer.” The Hexagon manuscript is awaiting moderation. The source reference is the public manuscript at its immutable Git revision. [Metadata](formalization.yaml) · [Palomar submission guide](https://palomar-registry.org/how-to-submit)
+Huilong Bian maintains the formalization. The registered metadata cites the review manuscript that preceded Hexagon v1. The current metadata points to the published paper. [Paper](https://hexagonmath.org/2611.01326v1) · [Metadata at registration](https://github.com/ArabesE/unit-square-packing-palomar/blob/b92c5a595de7f10a4e57f6e8cafd817c98ddf707/formalization.yaml) · [Current metadata](formalization.yaml)
 
 ## Reproduce the hosted preflight
 
