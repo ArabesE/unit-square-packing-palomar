@@ -1,0 +1,55 @@
+{
+  "palomar_pipeline": "351a8fde2398f75215fc3e4ada37061d0ef4f151",
+  "lean_sources": {
+    "schema_version": 1,
+    "module_required": true,
+    "maximum_lines": 10000,
+    "files_checked": 71
+  },
+  "challenge_lines": 64,
+  "challenge_bytes": 2782,
+  "configuration": {
+    "challenge_module": "Challenge",
+    "solution_module": "Solution",
+    "theorem_names": [
+      "SquarePacking.unrestricted_five_ninths",
+      "SquarePacking.least_waste_lower_bound",
+      "SquarePacking.half_integer_divergence"
+    ],
+    "definition_names": [],
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "enable_nanoda": true
+  },
+  "public_metadata_pending": [
+    {
+      "code": "formalization.invalid_field",
+      "field": "project.authors",
+      "message": "formalization.yaml field project.authors must be a nonempty list"
+    },
+    {
+      "code": "formalization.invalid_field",
+      "field": "project.license",
+      "message": "formalization.yaml field project.license must be a nonempty string"
+    },
+    {
+      "code": "formalization.invalid_field",
+      "field": "project.responsible_maintainers",
+      "message": "formalization.yaml field project.responsible_maintainers must be a nonempty list"
+    }
+  ],
+  "license_file_pending": "repository root has no conventional licence file (LICENSE, LICENCE, COPYING, UNLICENSE, or OFL)",
+  "upstream_schema_issues": [
+    {
+      "field": "project.authors",
+      "issue": "[] should be non-empty"
+    },
+    {
+      "field": "project.license",
+      "issue": "None is not of type 'string'"
+    }
+  ]
+}
